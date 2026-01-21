@@ -310,6 +310,8 @@ FROM mcr.microsoft.com/cbl-mariner/base/core:2.0.20250207 AS runtime
 
 RUN echo "== Install Core/UI Runtime Dependencies ==" && \
     tdnf    install -y \
+            btrfs-progs \
+            xfsprogs \
             cairo \
             chrony \
             dbus \
